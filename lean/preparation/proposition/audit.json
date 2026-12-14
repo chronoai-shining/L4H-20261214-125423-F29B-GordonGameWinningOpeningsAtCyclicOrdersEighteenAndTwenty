@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "首步零被排除，两个群的对合元九和十都被保留。",
+      "clause": "source-claim",
+      "conclusion": "十八阶恰为六、九、十二，二十阶为奇数与十的并集。",
+      "definitions": "非零步到达新位置后以零和该位置为访问集。",
+      "dependencies": "开局后步数界由未访问位置数给出，用递归胜负判断。",
+      "hypotheses": "获胜首步要求对手在剩余局面没有制胜延续。",
+      "nonvacuity": "十八阶六与十二给出对合元以外的制胜首步。",
+      "quantifiers": "十八与二十两个阶数分别遍历全部剩余类首步。",
+      "scope_and_credit": "第六页定理三的证明给出完整集合，已标注书面证明。限制到对合元的旧断言由此被否定。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "16b5ed85536fc4e48c8ad728ac9718e843ea5665f5e1f82de943a4eb51091c98",
+  "repository": "lean4human/L4H-20261214-125423-F29B-GordonGameWinningOpeningsAtCyclicOrdersEighteenAndTwenty",
+  "reviewer_operation": "site-review-rFDDZ6mAd3KjXvtpDq1IBKw2M75VQoPd00-cF0Y-lLk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "十八与二十两个阶数分别遍历全部剩余类首步。非零步到达新位置后以零和该位置为访问集。获胜首步要求对手在剩余局面没有制胜延续。十八阶恰为六、九、十二，二十阶为奇数与十的并集。首步零被排除，两个群的对合元九和十都被保留。十八阶六与十二给出对合元以外的制胜首步。开局后步数界由未访问位置数给出，用递归胜负判断。第六页定理三的证明给出完整集合，已标注书面证明。限制到对合元的旧断言由此被否定。",
+  "source_digest": "3918c91f853aa39ac44c6f3227d5c9bb79542863ffcaff95511ac601f91914bf",
+  "target_id": "proposition"
+}
