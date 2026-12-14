@@ -1,0 +1,28 @@
+import Gordon18Open1Part01
+
+namespace GordonCertificate
+
+theorem state18_1_146 : Checked 18 13 12 4143 131214 true :=
+  checkPacked_sound 18 13 12 4143 131214 true 0x8c3198b231a67ad8c5b1ae3260b6a48d235aa5c1904c14e725ca8212d2348f2310f4b1a4335ea619ec5ad6b7254873d4e725ae7b9e94356d73daf33e107a089611ad825894c1cf720884320e635ae7208473d4e7b88d71126334c97250b5b90b724cc718cb819086b60f339ef335ee431ac72c907a1af4414d235ec7b56d5b20f7198d239ac5accf640c4691cd52a1022d8d2418b732043360d735d022d25 0 (by decide +kernel)
+theorem state18_1_147 : Checked 18 13 13 8239 131342 true :=
+  checkPacked_sound 18 13 13 8239 131342 true 0x18ad63d45531a4211cc29dcf4b5f06bca4735af815a5694ee7b5ee4998d214ac6b20d3b1ed2398d735ec329cc729cc23d8573125731452b1853960e63da43914e219a9691cd2395039cca4b12d725496b0d04a5f04c14e6c12e83daf6c1ae819af530ab 0 (by decide +kernel)
+theorem state18_1_148 : Checked 18 13 14 16431 131598 true :=
+  checkPacked_sound 18 13 14 16431 131598 true 0xa5635652b56c5b9843b0cc331af818cc3110731de6239ab214ab82da87c1648391033a0b2b0ab61d65638a772de72b0f0241666b08c63d6b5b19063dae3318c3396882ceb2b1b03b0eb839ea 0 (by decide +kernel)
+theorem state18_1_149 : Checked 18 13 15 32815 132110 true :=
+  checkPacked_sound 18 13 15 32815 132110 true 0x291e62bd707c16c5b9e46396c7b9cf2a08f691cf7352b73da46bdc62b5eb74105631cf2398d79964691ad5b60b5b9ed6be0473e05211ac6bc8c695057912983509835ee21984635cd591906bd7083d8e72e0d639af6c08c73c8c6b8d0431ee7a18e7ad8e5b5ab7ba07 0 (by decide +kernel)
+theorem state18_1_150 : Checked 18 13 16 65583 133134 true :=
+  checkPacked_sound 18 13 16 65583 133134 true 0x2b4ce53dcf535ea711ae23caf23cac29d8e7b4ec7b5ce334cc829ae5348f695ae335cf4bccf6a9ae4bccd741844b52f511474c14c691ad7b1a94c1af7c1446908e4a5af8118d641c5498cd4b5863294d7258c4a530518e9319c97292f839c76c12c6998c7c1ef33490295cd39dc9814ae52585840a5734e75192c6b9e8 0 (by decide +kernel)
+theorem state18_1_151 : Checked 18 13 17 131119 135182 true :=
+  checkPacked_sound 18 13 17 131119 135182 true 0x1ee6bd2d6bd6d5388d6b88f2bdaf338ce7acae43dad439af735c56ba065a5cb6b88572d0f6990e299cb699cf535c46bca66b9c66bd457b5cd299ae7adcb711e5729e57256572dcf6b56d235066bd49699eb5bdae5b52b735464ad2d7b948821f0741265c1ad73ca7 0 (by decide +kernel)
+theorem state18_1_152 : Checked 18 14 5 47 131086 false :=
+  losing_with_all_replies 18 13 5 47 131086 [4, 5, 6, 7, 8, 9, 10, 11, 12] (by decide)
+    ⟨state18_1_143, state18_1_144, state18_1_145, state18_1_146, state18_1_147, state18_1_148, state18_1_149, state18_1_150, state18_1_151, trivial⟩
+theorem state18_1_153 : Checked 18 15 2 15 131078 true :=
+  winning_reply 18 14 2 15 131078 3 (by decide) state18_1_152
+theorem state18_1_154 : Checked 18 16 3 11 6 false :=
+  losing_with_all_replies 18 15 3 11 6 [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17] (by decide)
+    ⟨state18_1_11, state18_1_23, state18_1_34, state18_1_46, state18_1_57, state18_1_70, state18_1_81, state18_1_94, state18_1_107, state18_1_119, state18_1_130, state18_1_142, state18_1_153, trivial⟩
+theorem state18_1_155 : Checked 18 17 1 3 2 true :=
+  winning_reply 18 16 1 3 2 2 (by decide) state18_1_154
+
+end GordonCertificate

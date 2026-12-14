@@ -1,0 +1,16 @@
+import Gordon18Open9Part07
+
+namespace GordonCertificate
+
+theorem state18_9_258 : Checked 18 14 7 1921 164356 true :=
+  checkPacked_sound 18 14 7 1921 164356 true 0x184ae38cec519053a8c1185901960c415414306740c2638427438ec8050c29cca58c250b5ae2b8ab805632b86841d0b2a10b2c0673a0e882ce56ac6d1b8c730d670ada5418ee2acc35290741901304c360ca138ca573148338a7505c3194cd4142129dcd431a551dad69d5032cc5415ad6ace608cad19c685c1c670cc51850144106398270a20159c6b2ad0838d850954b3ace6530f03a8ed0c0265b4253aa0a8054529ceb5b1ab0b58559dc55ad432aa032a0ea70ca570d4e541032942519ca781d8709cee1ace3294ee7306a7398b71c2a5290a8058a440680a90e395c72b90782c27295c873a0b1b5a86a0cc59ceb5414382cc63ba0b51e0b1a1105a9901a988321a85ad0d5c0eb5b4ec6a10b6282a2a10c518a551ca7828ac339a82b4d02b8cd4414c714ad7296e81ccd61a0b73141414ed418e571dd0531aa5b56e6b1504360c5218a629a882c64 0 (by decide +kernel)
+theorem state18_9_259 : Checked 18 15 10 1793 131588 false :=
+  losing_with_all_replies 18 14 10 1793 131588 [1, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15] (by decide)
+    ⟨state18_9_244, state18_9_245, state18_9_246, state18_9_247, state18_9_249, state18_9_250, state18_9_251, state18_9_253, state18_9_255, state18_9_256, state18_9_257, state18_9_258, trivial⟩
+theorem state18_9_260 : Checked 18 16 8 769 131584 true :=
+  winning_reply 18 15 8 769 131584 2 (by decide) state18_9_259
+theorem state18_9_261 : Checked 18 17 9 513 512 false :=
+  losing_with_all_replies 18 16 9 513 512 [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17] (by decide)
+    ⟨state18_9_15, state18_9_32, state18_9_47, state18_9_65, state18_9_82, state18_9_98, state18_9_118, state18_9_134, state18_9_150, state18_9_164, state18_9_181, state18_9_197, state18_9_214, state18_9_229, state18_9_243, state18_9_260, trivial⟩
+
+end GordonCertificate
