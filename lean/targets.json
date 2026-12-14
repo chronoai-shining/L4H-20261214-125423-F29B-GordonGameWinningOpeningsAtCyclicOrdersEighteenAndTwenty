@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F29B-GordonGameWinningOpeningsAtCyclicOrdersEighteenAndTwenty",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a2e0936f1a6a9337341c2749e3a0076b77acdd79c5617a7d9f36e1f0395f0274",
+      "source": {
+        "revision": "5dc33e1545f5da999a19fc5e96ec4548c9a59708",
+        "path": "README.md",
+        "sha256": "3918c91f853aa39ac44c6f3227d5c9bb79542863ffcaff95511ac601f91914bf",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 6, Theorem 3, winning openings",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the cyclic group of order $18$, precisely the first steps $6,9,12$ preserve a White win. In the cyclic group of order $20$, precisely all odd steps and step $10$ preserve a White win.",
+          "title": "Winning first moves in the cyclic Gordon games of orders eighteen and twenty",
+          "value": "The two full move sets give exact counterexamples to the older restriction to the unique involution."
+        },
+        "zh": {
+          "statement": "在 $18$ 阶循环群上，恰有首步 $6,9,12$ 能维持白方必胜。在 $20$ 阶循环群上，恰有全部奇数步及一步 $10$ 能维持白方必胜。",
+          "title": "十八阶和二十阶循环 Gordon 游戏的制胜首步",
+          "value": "这两组完整首步是此前唯一对合元说法的反例。"
+        }
+      }
+    }
+  }
 }
