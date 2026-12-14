@@ -1,4 +1,5 @@
 import GordonPackedTrace
+import Gordon18Open2Part02
 
 namespace GordonCertificate
 

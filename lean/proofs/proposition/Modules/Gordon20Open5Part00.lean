@@ -1,4 +1,5 @@
 import GordonDirectTrace
+import Gordon18Open6Part08
 
 namespace GordonCertificate
 
