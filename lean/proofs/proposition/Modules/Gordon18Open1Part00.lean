@@ -1,4 +1,5 @@
 import GordonPackedTrace
+import GordonOpeningCases
 
 namespace GordonCertificate
 
