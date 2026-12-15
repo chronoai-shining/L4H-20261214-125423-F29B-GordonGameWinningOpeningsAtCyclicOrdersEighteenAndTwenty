@@ -1,4 +1,4 @@
-import GordonCertificate
+import GordonCertificateBridge
 import GordonSymmetry
 
 namespace GordonCertificate
